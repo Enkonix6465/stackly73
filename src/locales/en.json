@@ -1,0 +1,1344 @@
+{
+  "header": {
+    "home": "Home",
+    "home1": "Home 1",
+    "home2": "Home 2",
+    "about": "About Us",
+    "services": "Services",
+    "allServices": "All Services",
+    "strategy": "Strategy & Planning",
+    "digitalTransformation": "Digital Transformation",
+    "operations": "Operations Optimization",
+    "finance": "Financial Advisory",
+    "hr": "HR & Organizational Design",
+    "technology": "Technology & IT Consulting",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "language": "Language",
+    "english": "English",
+    "arabic": "Arabic",
+    "hebrew": "Hebrew",
+    "profile": "Profile",
+    "admin": "Admin",
+    "logout": "Logout",
+    "admindashboard": "Admin Dashboard"
+  },
+  "footer": {
+    "companyTitle": "Consulting / Business Solutions",
+    "companyTagline": "Strategize. Transform. Grow your business with expert consulting across operations, finance, and technology.",
+    "quickLinksTitle": "Quick Links",
+    "servicesTitle": "Services",
+    "contactTitle": "Contact Us",
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "blog": "Blog",
+    "contact": "Contact Us",
+    "copyright": "© {{year}} Consulting / Business Solutions — All rights reserved."
+  },
+  "common": {
+    "learnMore": "Learn more"
+  },
+  "home1": {
+    "title": "Revolutionizing Your Business with Cutting Edge IT Solutions",
+    "subtitleBadge": "Our Integrated IT Solutions",
+    "heroParagraph": "Welcome to our IT solution website, your stop for technology needs. We offer innovative solutions tailored to your business to help you scale and compete.",
+    "freeConsultation": "Free Consultation",
+    "discoverNow": "Discover Now",
+    "about": {
+      "bullets": {
+        "1": "Dramatically re-engineer value added IT systems.",
+        "2": "Highlight any unique selling points or differentiators.",
+        "3": "Incorporate visuals such as team photos and case studies."
+      }
+    },
+    "badge": {
+      "title": "24/7 Support",
+      "subtitle": "TechXen Technology & IT Solution"
+    },
+    "strategy": {
+      "badge": "Best IT Solution",
+      "title": "Let's Elevate Your Business with Strategic IT Solutions",
+      "paragraph": "At TechXen, we design flexible IT solutions to address your specific challenges and goals — from secure networks to managed services that let you focus on your core business.",
+      "items": [
+        {
+          "title": "Network Infrastructure Solutions",
+          "desc": "Build a reliable and secure network infrastructure that supports your business operations."
+        },
+        {
+          "title": "Managed IT Services",
+          "desc": "Focus on core business activities while we manage your IT needs with proactive support."
+        }
+      ],
+      "cta": "Discover More"
+    },
+    "aboutBadge": "About Our Company",
+    "aboutHeading": "Discover Our Story Empowering Business Through Innovation",
+    "aboutParagraph": "TechXen is a pioneering force in the realm of technology and IT solutions, dedicated to revolutionising the way businesses thrive in the digital age.",
+    "discoverMore": "Discover More",
+    "workForIndustry": "WORK FOR ANY INDUSTRY",
+    "solutionsHeading": "Best Solutions, For All Organizations",
+    "solutionsParagraph": "We deliver industry-focused services to help businesses scale, modernize and transform.",
+    "industries": {
+      "software": "Software",
+      "fintech": "Fintech",
+      "healthcare": "Healthcare",
+      "dataMining": "Data Mining",
+      "machineLearning": "Machine learning",
+      "medical": "Medical",
+      "entertainment": "Entertainment",
+      "ai": "AI",
+      "manufacturing": "Manufacturing",
+      "logistics": "Logistics"
+    },
+
+    "why": {
+      "badge": "Why Choose Us",
+      "title": "We Create Result-Oriented Dynamic Applications",
+      "paragraph": "Over 25 years working in IT services developing software applications and mobile apps for clients all over the world.",
+      "items": [
+        {
+          "title": "First Growing Process",
+          "desc": "At vero eos et accusamus et iusto odio praesentium."
+        },
+        {
+          "title": "Clean code",
+          "desc": "At vero eos et accusamus et iusto odio praesentium."
+        },
+        {
+          "title": "Well Documentation",
+          "desc": "At vero eos et accusamus et iusto odio praesentium."
+        }
+      ],
+      "cta": "Discover More"
+    },
+    "tech": {
+      "badge": "TECHNOLOGY INDEX",
+      "headingLine1": "What Technology We Are Using",
+      "headingLine2": "For Our Valued Customers",
+      "ariaLabel": "Technology logos"
+    }
+  },
+  "home2": {
+    "title": "Smarter Consulting. Faster Results.",
+    "heroParagraph": "We partner with organizations to modernize technology, optimize operations, and unlock new growth with data-driven solutions.",
+    "cta": {
+      "talk": "Talk to an expert",
+      "explore": "Explore services"
+    },
+    "services": {
+      "badge": "OUR SERVICES",
+      "heading": "How we help organizations",
+      "items": [
+        "Strategy & Consulting",
+        "Cloud Migration",
+        "Data Engineering",
+        "AI & Machine Learning",
+        "Managed Services",
+        "Cybersecurity"
+      ],
+      "description": "Short description explaining the value and typical outcomes for this service offering."
+    },
+    "approach": {
+      "title": "Our Approach",
+      "paragraph": "We combine domain expertise and modern engineering practices to deliver measurable outcomes — fast.",
+      "steps": [
+        {
+          "title": "Discovery",
+          "desc": "Understand needs and define success metrics."
+        },
+        {
+          "title": "Design & Prototype",
+          "desc": "Rapid prototypes to validate assumptions."
+        },
+        {
+          "title": "Scale & Operate",
+          "desc": "Deliver production-ready systems with SRE practices."
+        }
+      ]
+    },
+    "case": {
+      "badge": "CASE STUDIES",
+      "heading": "Proven outcomes, measurable impact",
+      "paragraph": "We focus on delivering business value. A few metrics that show how we help clients scale.",
+      "stats": {
+        "projects": "Projects Delivered",
+        "satisfaction": "Client Satisfaction",
+        "support": "Global Support"
+      }
+    },
+    "tech": {
+      "badge": "TECHNOLOGY",
+      "heading": "We work with modern platforms"
+    },
+    "contact": {
+      "title": "Ready to transform?",
+      "paragraph": "Book a free consultation and roadmap session with our specialists.",
+      "cta": "Get Started"
+    }
+  },
+  "index": {
+    "title": "Consulting / Business Solutions",
+    "description": "Consulting and business transformation services",
+    "heading": "Consulting & Business Solutions",
+    "subheading": "We help organizations transform operations, modernize technology, and accelerate growth.",
+    "cta": "Get started"
+  },
+  "about": {
+    "title": "About Us",
+    "description": "We deliver strategy, transformation and measurable results for businesses of all sizes.",
+    "heroTitle": "Consulting that delivers measurable outcomes",
+    "heroParagraph": "We combine strategy, analytics and engineering to accelerate transformation and deliver sustainable growth. Our teams focus on clarity, speed and measurable impact so leadership can act with confidence.",
+    "introBadge": "Our Introduction",
+    "missionHeading": "High-velocity route to commercial achievement.",
+    "missionParagraph": "We partner with leadership to prioritise, pilot and scale initiatives that deliver measurable improvements in cost, customer experience and operational resilience.",
+    "moreAbout": "More about",
+    "impactHeading": "Providing IT solutions & services for startups",
+    "impactParagraph": "We design pragmatic solutions that help early-stage teams scale faster — from product strategy to delivery and support.",
+    "mission": {
+      "left": [
+        "Research & strategic planning",
+        "Marketing communications",
+        "Qualitative & quantitative research"
+      ],
+      "right": ["Communications audit", "Competitive analysis"]
+    },
+    "features": [
+      {
+        "title": "Quality Solution for Business",
+        "desc": "Each demo built with Teba will look different. Customize almost anything in the appearance of your project."
+      },
+      {
+        "title": "Amazing Expert Teams",
+        "desc": "Highly experienced teams to help you deliver faster with fewer risks and better outcomes."
+      },
+      {
+        "title": "Urgent Support For Clients",
+        "desc": "Round-the-clock support for urgent issues so your operations stay running."
+      }
+    ],
+    "servicesSnapshotHeading": "Services snapshot",
+    "servicesSnapshot": [
+      {
+        "title": "Business Strategy",
+        "desc": "Strategic planning, M&A diligence and transformation roadmaps that align leadership and execution."
+      },
+      {
+        "title": "Technology & Cloud",
+        "desc": "Cloud-native platform builds, secure migrations and data strategy to unlock analytics and automation."
+      },
+      {
+        "title": "Finance & Ops",
+        "desc": "Working capital optimisation, FP&A transformation and process automation to improve margins."
+      }
+    ],
+    "teamHeading": "Meet our experts",
+    "teamParagraph": "Seasoned consultants, operators and engineers who partner with clients to design, deliver and sustain change. We bring domain experience, technical depth and practical delivery skills.",
+    "team": {
+      "members": [
+        {
+          "name": "John Smith",
+          "role": "Founder & CEO"
+        },
+        {
+          "name": "Alice Johnson",
+          "role": "Strategy Lead"
+        },
+        {
+          "name": "Raj Patel",
+          "role": "Cloud Architect"
+        },
+        {
+          "name": "Carlos Mendes",
+          "role": "Operations Specialist"
+        },
+        {
+          "name": "Maya Lopez",
+          "role": "Change Management"
+        },
+        {
+          "name": "Omar Haddad",
+          "role": "Data & Analytics"
+        },
+        {
+          "name": "Sofia Petrova",
+          "role": "Customer Experience"
+        },
+        {
+          "name": "Kenji Watanabe",
+          "role": "IT Architecture"
+        }
+      ]
+    },
+    "testimonialsHeading": "What clients say",
+    "testimonials": [
+      {
+        "quote": "Their pragmatic approach reduced our operating costs and improved fulfilment times — delivered on time and on budget.",
+        "name": "Sara Williams",
+        "role": "COO, RetailCo"
+      },
+      {
+        "quote": "A fast, disciplined team that balanced strategy with execution — they made measurable improvements within months.",
+        "name": "Michael Chen",
+        "role": "Head of Technology, FinBank"
+      },
+      {
+        "quote": "They helped us prioritize the right initiatives and build internal capability so improvements stuck.",
+        "name": "Priya Nair",
+        "role": "VP Product, SaaSify"
+      },
+      {
+        "quote": "Clear governance, strong delivery and measurable outcomes — a truly collaborative partnership.",
+        "name": "Liam O'Connor",
+        "role": "CFO, LogisticsX"
+      }
+    ],
+    "contact": {
+      "heading": "Let's work together",
+      "paragraph": "If you're ready to explore how we can help your organisation, reach out for a complimentary discovery conversation.",
+      "button": "Book a discovery call"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "description": "End-to-end consulting and delivery across strategy, cloud, analytics and operations.",
+    "gridHeading": "What we do",
+    "approach": {
+      "heading": "Our approach",
+      "paragraph": "We combine strategy, analytics and engineering to deliver measurable outcomes. Our engagements are structured to deliver value quickly while building the capability to sustain change.",
+      "features": {
+        "1": {
+          "title": "Diagnose & prioritise",
+          "body": "Rapid assessments to identify the highest-impact opportunities and align leadership on outcomes."
+        },
+        "2": {
+          "title": "Deliver & scale",
+          "body": "Cross-functional squads deliver MVPs and scale capabilities through tooling and automation."
+        },
+        "3": {
+          "title": "Embed & sustain",
+          "body": "Build capability through training, playbooks and governance to lock in benefits."
+        }
+      }
+    },
+    "bookDiscovery": "Book a discovery call",
+    "items": {
+      "strategy": {
+        "title": "Strategy & Planning",
+        "short": "Align leadership on high-impact priorities, roadmaps and measurable KPIs to drive strategic growth."
+      },
+      "digitalTransformation": {
+        "title": "Digital Transformation",
+        "short": "Modernise platforms and migrate to cloud-native architectures that reduce risk and enable scale."
+      },
+      "operations": {
+        "title": "Operations Optimization",
+        "short": "Streamline processes, reduce cost and improve throughput through targeted operational improvements."
+      },
+      "finance": {
+        "title": "Financial Advisory",
+        "short": "Deliver actionable finance transformation, forecasting and commercial due diligence support."
+      },
+      "hr": {
+        "title": "HR & Organizational Design",
+        "short": "Align organisation design, roles and governance to support strategic priorities and ways of working."
+      },
+      "technology": {
+        "title": "Technology & IT Consulting",
+        "short": "Architect, build and secure platforms with pragmatic engineering and ops practices."
+      }
+    },
+    "testimonialsHeading": "Hear what our happy clients say",
+    "caseStudies": {
+      "retailco": {
+        "title": "RetailCo: Fulfilment optimisation",
+        "tag": "Operations",
+        "summary": "Reduced operating costs and improved fulfilment times through process redesign and automation."
+      },
+      "finbank": {
+        "title": "FinBank: Tech transformation",
+        "tag": "Technology",
+        "summary": "Delivered a cloud migration and platform re-architecture to improve scalability and reduce TCO."
+      },
+      "saasify": {
+        "title": "SaaSify: Product & ops",
+        "tag": "Product",
+        "summary": "Helped prioritise initiatives and build delivery capability to accelerate feature throughput."
+      }
+    },
+    "testimonials": {
+      "t1": {
+        "quote": "Working with luminix was a game-changer for our company. Extremely recommended for businesses looking for transformative solutions.",
+        "name": "Bonsey Johnson",
+        "role": "Businessman"
+      },
+      "t2": {
+        "quote": "Our experience was characterized by a results-driven approach that really made a difference. They are a reliable partner for driving success.",
+        "name": "Daniel Turner",
+        "role": "Founder@ XYZ Company"
+      },
+      "t3": {
+        "quote": "Working with luminix was a game-changer for our company. Extremely recommended for businesses looking for transformative solutions.",
+        "name": "Michael Ramirez",
+        "role": "Director Of ZuBaz"
+      },
+      "t4": {
+        "quote": "As CEO of Business Industries, I must appreciate the outstanding service. Our company grew as a result of their strategic direction.",
+        "name": "Khairul Basr",
+        "role": "CEO @Company"
+      },
+      "t5": {
+        "quote": "What impressed us the most about them was their commitment to transparent communication. A trusted navigating complex business landscapes.",
+        "name": "Rick Ferrari",
+        "role": "Manager"
+      },
+      "t6": {
+        "quote": "Working with luminix was a game-changer for our company. Extremely recommended for businesses looking for transformative solutions.",
+        "name": "Harry McKendy",
+        "role": "Businessman"
+      }
+    },
+    "contact": {
+      "heading": "Ready to get started?",
+      "paragraph": "Book a complimentary discovery conversation to explore how we can help.",
+      "button": "Book a discovery call"
+    }
+  },
+  "strategyPlanning": {
+    "pageTitle": "Strategy & Planning — Enkonix Insights",
+    "metaDescription": "Strategy and planning services: how we help mid-market firms align strategy, portfolios and delivery to accelerate outcomes.",
+    "hero": {
+      "title": "Strategy & Planning",
+      "paragraph": "Align strategy, delivery and budgets so your organisation consistently converts intent into measurable outcomes.",
+      "cta": "Book a strategy call"
+    },
+    "overview": {
+      "heading": "Overview & common challenges",
+      "paragraph": "Mid-market firms often struggle with unclear priorities, fragmented data and governance, and difficulty turning strategy into a predictable delivery rhythm. We help teams simplify the problem and create repeatable patterns.",
+      "bullets": {
+        "1": "Conflicting priorities across functions",
+        "2": "Lack of measurable outcomes tied to strategy",
+        "3": "Governance that slows decisions",
+        "4": "Delivery teams disconnected from strategic intent"
+      }
+    },
+    "imageAlt": "Strategy overview",
+    "approach": {
+      "heading": "Our approach — practical & measurable",
+      "paragraph": "We run focused discovery, create lightweight decision frameworks and deliver fast pilots that embed new behaviours.",
+      "features": {
+        "1": {
+          "title": "Discover",
+          "body": "Rapid interviews and data checks to find high-impact decisions."
+        },
+        "2": {
+          "title": "Define",
+          "body": "Clear metrics, owners and acceptance criteria for each decision."
+        },
+        "3": {
+          "title": "Deliver",
+          "body": "Short pilots that prove value and create reusable templates."
+        }
+      }
+    },
+    "timeline": {
+      "week1": { "label": "Week 1", "title": "Discovery" },
+      "week2": { "label": "Week 2–4", "title": "Prototype" },
+      "week3": { "label": "Week 5–8", "title": "Pilot" },
+      "week4": { "label": "Week 9+", "title": "Scale" }
+    },
+    "testimonial": {
+      "quote": "We landed a single decision model that reduced monthly forecasting effort by 50%.",
+      "author": "Retail Director"
+    },
+    "servicesHeading": "Services we offer",
+    "stats": {
+      "reduction": "Avg. reduction in decision time",
+      "payback": "Pilot to payback (typical)",
+      "timeToValue": "Faster time-to-value vs projects"
+    },
+    "cards": {
+      "strategyArticulation": {
+        "title": "Strategy articulation",
+        "body": "Facilitated workshops to align leaders, set measurable themes and a clear 90-day plan."
+      },
+      "portfolioPrioritisation": {
+        "title": "Portfolio prioritisation",
+        "body": "Scoring and trade-off frameworks to prioritise initiatives by value and risk."
+      },
+      "decisionOps": {
+        "title": "Decision ops & governance",
+        "body": "Design simple governance with clear owners and time-boxed escalation."
+      },
+      "executionCoaching": {
+        "title": "Execution coaching",
+        "body": "Embed coaches to help teams convert priorities into measurable outcomes."
+      }
+    },
+    "clientTestimonial": {
+      "heading": "Client testimonial",
+      "body": "Enkonix helped us align our leadership, focus on the right metrics and cut decision time by half — the pilot paid for itself in 8 weeks.",
+      "author": "Head of Product, Retailer"
+    },
+    "ready": { "heading": "Ready to start?", "book": "Book discovery" },
+    "caseStudies": {
+      "heading": "Case studies",
+      "retail": {
+        "alt": "Retail seasonal planning",
+        "title": "Retail chain — seasonal planning",
+        "desc": "Reduced planning cycle by 40% and improved forecast accuracy with a single decision model for inventory and promotions."
+      },
+      "saas": {
+        "alt": "SaaS roadmap",
+        "title": "SaaS provider — prioritised roadmap",
+        "desc": "Reprioritised product backlog to focus on revenue-driving experiments and reduced time-to-value for customers."
+      },
+      "manufacturing": {
+        "alt": "Manufacturing efficiency",
+        "title": "Manufacturer — faster planning cycles",
+        "desc": "Shortened planning cycles and improved cross-functional alignment, unlocking faster response to demand changes."
+      }
+    },
+    "cta": {
+      "heading": "Want to learn more?",
+      "paragraph": "Book a strategy call and we’ll share frameworks and patterns that have worked for similar organisations.",
+      "button": "Book a strategy call",
+      "learnMore": "Learn more"
+    }
+  },
+  "digitalTransformation": {
+    "pageTitle": "Digital transformation — Enkonix Insights",
+    "metaDescription": "Digital transformation for mid-market firms: practical cloud adoption, data foundations and repeatable delivery patterns to accelerate value.",
+    "hero": {
+      "title": "Digital transformation that actually delivers",
+      "paragraph": "Practical cloud adoption, stronger data foundations and repeatable delivery patterns so mid-market firms convert investment into measurable value.",
+      "cta": "Start a transformation conversation"
+    },
+    "overview": {
+      "heading": "Why digital transformation stalls",
+      "paragraph": "Transformation projects often fail to deliver because teams chase technology without clear outcomes, lack data that supports decisions, or adopt cloud patterns that aren't aligned to business priorities. We focus on the smallest changes that unlock predictable, measurable value.",
+      "bullets": {
+        "1": "Technology-first roadmaps with no clear business metrics",
+        "2": "Data scattered across teams and systems",
+        "3": "Siloed delivery that doesn't embed operational change",
+        "4": "Premature scale without an effective pilot and feedback loop"
+      }
+    },
+    "imageAlt": "Strategy overview",
+    "approach": {
+      "heading": "How we make transformation stick",
+      "paragraph": "We combine outcome-focused discovery, pragmatic engineering patterns and short pilots to prove value quickly. That creates the case and capability to scale safely.",
+      "features": {
+        "1": {
+          "title": "Discover",
+          "body": "Targeted discovery to identify high-impact use cases and the smallest viable changes."
+        },
+        "2": {
+          "title": "Define",
+          "body": "Clear success metrics, owners and acceptance criteria so pilots can be evaluated objectively."
+        },
+        "3": {
+          "title": "Deliver",
+          "body": "Short, measurable pilots that validate value and create reusable delivery patterns."
+        }
+      }
+    },
+    "timeline": {
+      "badge": "Typical engagement phases",
+      "week1": { "label": "Week 1", "title": "Discovery" },
+      "week2": { "label": "Weeks 2–4", "title": "Prototype & validate" },
+      "week3": { "label": "Weeks 5–8", "title": "Pilot & measure" },
+      "week4": { "label": "Week 9+", "title": "Scale" }
+    },
+    "testimonial": {
+      "quote": "The pilot proved out our assumptions and within two months we were already seeing a measurable uplift in customer retention.",
+      "author": "CTO, SaaS provider"
+    },
+    "servicesHeading": "Services we offer",
+    "stats": {
+      "reduction": "Typical reduction in lead time to deploy",
+      "payback": "Pilot to measurable benefit (typical)",
+      "timeToValue": "Faster time-to-value vs traditional projects"
+    },
+    "cards": {
+      "cloudStrategy": {
+        "title": "Cloud strategy & roadmap",
+        "body": "Pragmatic cloud adoption plans that prioritise quick wins and minimise migration risk."
+      },
+      "dataFoundations": {
+        "title": "Data foundations",
+        "body": "Build a single source of truth and analytics patterns that unlock actionable insights."
+      },
+      "delivery": {
+        "title": "Delivery & platform engineering",
+        "body": "Implement repeatable platform patterns and CI/CD to make pilots low-cost and safe to run."
+      },
+      "changeCoaching": {
+        "title": "Change & adoption coaching",
+        "body": "Practical coaching to ensure new ways of working stick."
+      }
+    },
+    "clientTestimonial": {
+      "heading": "Client testimonial",
+      "body": "Enkonix helped us run a lightweight pilot, prove the business case and scale a platform pattern that reduced time-to-onboard by 40%.",
+      "author": "— CTO, Fintech"
+    },
+    "ready": { "heading": "Ready to start?", "book": "Book discovery" },
+    "caseStudies": {
+      "heading": "Case studies",
+      "saas": {
+        "title": "SaaS provider — pilot to scale",
+        "desc": "Validated a revenue-focused experiment and reduced onboarding time by 40%."
+      },
+      "retail": {
+        "title": "Retail chain — forecasting platform",
+        "desc": "Built a single forecasting model that cut planning time and improved margin predictions."
+      },
+      "fintech": {
+        "title": "Fintech — faster onboarding",
+        "desc": "Short pilots and repeatable platform patterns reduced onboarding friction and time-to-live."
+      }
+    },
+    "cta": {
+      "heading": "Ready to make strategy real?",
+      "paragraph": "Book a short discovery call and we'll sketch a practical 90-day plan that starts delivering measurable outcomes quickly.",
+      "button": "Book discovery",
+      "learnMore": "See services"
+    }
+  },
+  "contact": {
+    "title": "Contact us",
+    "description": "Get in touch — book a discovery call, request a proposal, or find our offices.",
+    "hero": {
+      "title": "Let’s talk about your next transformation",
+      "paragraph": "Book a short discovery call and we’ll sketch a practical plan to reduce risk and deliver value fast.",
+      "bookDiscovery": "Book a discovery",
+      "seeServices": "See services",
+      "testimonial": {
+        "quote": "This software simplifies the website building process, making it a breeze to manage our online presence.",
+        "name": "John Smith",
+        "role": "Founder & CEO"
+      }
+    },
+    "form": {
+      "intro": "Have a question or feedback? Fill out the form below, and we'll get back to you as soon as possible.",
+      "namePlaceholder": "Full name",
+      "emailPlaceholder": "Your email",
+      "subjectPlaceholder": "Subject",
+      "messagePlaceholder": "Your message..",
+      "consent": "I agree to being contacted about my enquiry.",
+      "submit": "Send message"
+    },
+    "otherWays": {
+      "heading": "Other ways to reach us"
+    },
+    "cards": {
+      "visit": {
+        "title": "Visit us",
+        "subtitle": "Don Valley, Toronto, CA",
+        "linkText": "View on maps"
+      },
+      "phone": {
+        "title": "Phone",
+        "subtitle": "+87 765338763653",
+        "linkText": "Call us"
+      },
+      "mail": {
+        "title": "Mail",
+        "subtitle": "info@stackly.com",
+        "linkText": "Send mail"
+      }
+    },
+    "faq": {
+      "badge": "Help Center",
+      "heading": "Frequently asked",
+      "paragraph": "Answers to common questions about working with us, our process, and how we run engagements. If you can't find what you're looking for, reach out and we'll help.",
+      "learnMore": "Learn more",
+      "items": {
+        "1": {
+          "q": "What is business consulting ?",
+          "a": "We help organisations solve strategy, operations and technology challenges with pragmatic plans and delivery support."
+        },
+        "2": {
+          "q": "Why wouldn't I just hire my own animator ?",
+          "a": "Bringing in specialists reduces ramp time and gives access to domain experience across similar projects — often proving more cost-effective."
+        },
+        "3": {
+          "q": "How does the firm ensure data privacy?",
+          "a": "We follow industry best practices, contractual protections and secure hosting — and can adapt controls to your compliance needs."
+        },
+        "4": {
+          "q": "Can I use this to create and sell a product ?",
+          "a": "Yes. We work with product teams to design, build and operationalise products for external customers."
+        }
+      }
+    },
+    "success": {
+      "title": "Message sent",
+      "paragraph": "Thank you for your message — we'll get back to you within 1–2 business days.",
+      "close": "Close"
+    },
+    "cta": {
+      "heading": "Ready to get started?",
+      "paragraph": "Book a discovery call and we’ll prepare a short plan that outlines next steps and quick wins.",
+      "button": "Book discovery"
+    }
+  },
+  "blog": {
+    "title": "Insights",
+    "description": "Articles and thinking on strategy, cloud, analytics and operations for business leaders.",
+    "heroTitle": "Insights",
+    "heroParagraph": "Thought leadership and practical playbooks on consulting, cloud, analytics and business operations.",
+    "latestPosts": "Latest posts",
+    "read": "Read",
+    "playbooks": {
+      "heading": "Consulting playbooks",
+      "paragraph": "Practical frameworks we use when advising clients — from prioritisation to delivery governance.",
+      "items": {
+        "1": {
+          "title": "Rapid assessment",
+          "desc": "Structured diagnostics to identify quick wins."
+        },
+        "2": {
+          "title": "Roadmap & prioritisation",
+          "desc": "Decision frameworks that align leadership."
+        },
+        "3": {
+          "title": "Capability build",
+          "desc": "Playbooks, training and governance to sustain change."
+        }
+      },
+      "cta": "Book a workshop"
+    },
+    "technology": {
+      "heading": "Technology & cloud",
+      "paragraph": "Patterns for platform modernisation, cloud migration and operational resilience.",
+      "cta": "Talk to our cloud team",
+      "features": {
+        "cloud-migration": {
+          "title": "Cloud migration",
+          "desc": "Minimise risk during migration with a phased approach."
+        },
+        "security-ops": {
+          "title": "Security & ops",
+          "desc": "Operational patterns to secure and run platforms."
+        },
+        "platform-eng": {
+          "title": "Platform engineering",
+          "desc": "Automation and tooling for repeatable delivery."
+        },
+        "resilience-cost": {
+          "title": "Resilience & cost",
+          "desc": "Improve availability while optimising spend."
+        }
+      }
+    },
+    "clients": {
+      "heading": "Meet our clients",
+      "paragraph": "We partner with growth-focused organisations across industries — here are a few we've helped scale.",
+      "workWithUs": "Work with us"
+    },
+    "cta": {
+      "heading": "Ready to accelerate change?",
+      "paragraph": "We help organisations align strategy to delivery, modernise platforms and build operating capability. Let's talk about your priorities.",
+      "bookDiscovery": "Book a discovery call",
+      "exploreServices": "Explore services"
+    },
+    "posts": {
+      "aligningStrategy": {
+        "title": "Aligning strategy with execution: a practical playbook",
+        "excerpt": "How to translate high-level strategy into quarterly priorities, decision frameworks and measurable outcomes.",
+        "date": "2025-09-10",
+        "author": "Jane Miller",
+        "readingMinutes": "6"
+      },
+      "modernCloudAdoption": {
+        "title": "Modern cloud adoption without the usual risks",
+        "excerpt": "A pragmatic approach to cloud migration that balances speed, cost and operational resilience.",
+        "date": "2025-08-22",
+        "imageAlt": "Cloud adoption",
+        "author": "Arun Patel",
+        "readingMinutes": "7"
+      },
+      "dataDrivenDecisionMaking": {
+        "title": "Building data-driven decision making in mid-market firms",
+        "excerpt": "Start small: focus on one decision, instrument carefully, and scale insights across the organisation.",
+        "date": "2025-07-30",
+        "imageAlt": "Data-driven decisions",
+        "author": "Sofia Gomez",
+        "readingMinutes": "7"
+      }
+    },
+    "related": {
+      "heading": "Related posts",
+      "seeAll": "See all insights"
+    },
+    "readingUnit": "min read",
+    "postContent": {
+      "aligningStrategy": {
+        "quickSummary": {
+          "heading": "Quick summary",
+          "body": "A compact playbook to convert strategy into measurable quarterly outcomes — focus on decisions, rapid assessment, and fast feedback loops."
+        },
+        "lead": "Many organisations struggle to convert strategy into tangible outcomes because work often stops at vision-setting. This playbook gives a short, practical approach you can use immediately.",
+        "blockquote": "Focus on one strategic decision at a time — it forces clarity and aligns effort.",
+        "steps": {
+          "1": {
+            "title": "Start with the decision",
+            "body": "Identify the single decision that will change the trajectory of your business and make success metrics explicit."
+          },
+          "2": {
+            "title": "Snapshot the current state",
+            "body": "Run a 2–4 week rapid assessment: interviews, data pulls and dependency mapping."
+          },
+          "3": {
+            "title": "Design a focused roadmap",
+            "body": "Choose 3–5 quarterly objectives, assign owners, and link each objective to a measurable outcome."
+          },
+          "4": {
+            "title": "Establish fast feedback loops",
+            "body": "Instrument early and track weekly signals so you can iterate quickly."
+          },
+          "5": {
+            "title": "Organise governance for speed",
+            "body": "Use short tactical cadences and time-boxed decision points to maintain momentum."
+          }
+        },
+        "cta": "Book a discovery call"
+      },
+      "modernCloudAdoption": {
+        "quickSummary": {
+          "heading": "In short",
+          "body": "Practical steps to adopt cloud platforms with limited disruption — plan for cost, automate governance and pilot at pace."
+        },
+        "lead": "Cloud offers speed and agility, but poor planning introduces cost, security and operational risks. This guide shows a low-friction adoption path that protects your business while enabling rapid value delivery.",
+        "blockquote": "Pilot small, automate fast, and measure what matters — not everything.",
+        "stepsHeading": "Five pragmatic steps",
+        "steps": {
+          "1": {
+            "title": "Set outcome-based pilots",
+            "body": "Pick a narrow, valuable use-case (e.g., an analytics pipeline or a customer-facing microservice). Define clear success metrics and a 6–12 week timescale."
+          },
+          "2": {
+            "title": "Automate governance early",
+            "body": "Use IaC and policy-as-code to enforce baseline security, permissions and cost controls from day one."
+          },
+          "3": {
+            "title": "Measure cost and risk continuously",
+            "body": "Track spend per pilot, set budget alerts and run post-mortems for expensive resources. Treat cost as a first-class metric."
+          },
+          "4": {
+            "title": "Teach teams by doing",
+            "body": "Embed platform engineers with product teams during pilots so knowledge and ownership transfer naturally."
+          },
+          "5": {
+            "title": "Plan the roll‑out, not the lift",
+            "body": "Move from pilot to scaled adoption with a runway: template projects, shared platform services and a clear migration roadmap."
+          }
+        },
+        "postscript": "If you want, we can sketch a pilot for your top use-case and deliver a 6-week proof of value.",
+        "cta": "Request a pilot"
+      },
+      "dataDrivenDecisionMaking": {
+        "quickSummary": {
+          "heading": "In short",
+          "body": "Start small: pick a repeatable decision, instrument the right signal, assign an owner and iterate. This creates momentum without heavy upfront investment."
+        },
+        "lead": "Mid-market firms don't need a data science factory to make better decisions. The goal is repeatability: consistent signals, simple metrics and clear ownership.",
+        "blockquote": "Reliable data + clear ownership = faster, less risky decisions.",
+        "stepsHeading": "Five steps to get started",
+        "steps": {
+          "1": {
+            "title": "Pick a high-value decision",
+            "body": "Find a recurring decision that impacts revenue, cost or retention and that your teams make often — for example, campaign budget allocation or pricing changes."
+          },
+          "2": {
+            "title": "Define a single metric",
+            "body": "Agree on one clear metric that represents success for the decision. Keep it simple and measurable."
+          },
+          "3": {
+            "title": "Instrument minimal, accurate data",
+            "body": "Collect only what's necessary, add validation rules and make the data accessible to the team that acts on it."
+          },
+          "4": {
+            "title": "Create a weekly feedback loop",
+            "body": "Deliver short dashboards or alerts focused on the metric, trend and a suggested action — not a long report."
+          },
+          "5": {
+            "title": "Turn outcomes into templates",
+            "body": "When a pattern works, create a template pipeline, dashboard and runbook so other teams can reuse the approach."
+          }
+        },
+        "postscript": "We can help map your first three decisions and deliver a 6–8 week pilot that demonstrates impact and builds capability.",
+        "cta": "Start a pilot"
+      }
+    },
+    "tags": {
+      "strategy": "Strategy",
+      "execution": "Execution",
+      "cloud": "Cloud",
+      "security": "Security",
+      "data": "Data",
+      "operations": "Operations"
+    },
+    "author": {
+      "jane": {
+        "initials": "JM",
+        "name": "Jane Miller",
+        "role": "Author • Principal Consultant",
+        "bio": "Jane leads strategy and operational transformation engagements with a focus on measurable outcomes and fast delivery.",
+        "cta": "Work with Jane"
+      }
+    },
+    "sidebar": {
+      "enkonix": {
+        "title": "Enkonix Advisors",
+        "role": "Cloud & Platform team",
+        "blurb": "We help teams adopt cloud platforms with pragmatic delivery and strong guardrails — small pilots that scale.",
+        "cta": "Talk to an expert"
+      },
+      "dataDriven": {
+        "title": "Enkonix Advisors",
+        "role": "Data & Insights",
+        "blurb": "Practical help to build measurement, analytics and operational ownership so insights become decisions.",
+        "cta": "Talk to an expert"
+      }
+    }
+  },
+  "operationsOptimization": {
+    "pageTitle": "Operations optimization — Enkonix Insights",
+    "metaDescription": "Operations optimisation for mid-market firms: streamline workflows, add observability and automate repeatable tasks to reduce cost and risk.",
+    "hero": {
+      "title": "Operations optimization for mid-market leaders",
+      "paragraph": "Streamline operations, reduce handoffs and embed automated processes so teams deliver faster with less risk.",
+      "cta": "Book an ops optimisation call"
+    },
+    "overview": {
+      "heading": "Operational friction we solve",
+      "paragraph": "Inefficient handoffs, manual reconciliation processes and poor observability increase cost and slow outcomes. We optimise workflows, automate repeatable tasks and surface the right telemetry so teams can act faster.",
+      "bullets": {
+        "1": "Manual reconciliation and frequent operational fire-drills",
+        "2": "Poor visibility into performance and cost drivers",
+        "3": "High operational overhead from one-off engineering work",
+        "4": "Lack of clear SLAs and runbooks for critical flows"
+      }
+    },
+    "imageAlt": "Strategy overview",
+    "approach": {
+      "heading": "Our ops-first approach",
+      "paragraph": "We run focused operational discovery, design reliable automation patterns and deliver small pilots that reduce cycle time and operational cost.",
+      "features": {
+        "1": {
+          "title": "Discover",
+          "body": "Targeted operational discovery to identify high-impact workflow improvements."
+        },
+        "2": {
+          "title": "Define",
+          "body": "Clear operational KPIs, owners and escalation paths so improvements are measurable."
+        },
+        "3": {
+          "title": "Deliver",
+          "body": "Short pilots that automate manual steps and reduce mean-time-to-recover."
+        }
+      }
+    },
+    "timeline": {
+      "badge": "Typical engagement phases",
+      "week1": { "label": "Week 1", "title": "Ops discovery" },
+      "week2": { "label": "Weeks 2–4", "title": "Automate & validate" },
+      "week3": { "label": "Weeks 5–8", "title": "Pilot & measure" },
+      "week4": { "label": "Week 9+", "title": "Scale" }
+    },
+    "testimonial": {
+      "quote": "Automating a handful of reconciliation tasks saved our ops team dozens of hours each week.",
+      "author": "Head of Ops, Retailer"
+    },
+    "servicesHeading": "Services we offer",
+    "stats": {
+      "reduction": "Typical reduction in manual effort",
+      "incidentReduction": "Decrease in incident frequency after baseline fixes",
+      "timeToWin": "Typical time to a measurable cost or performance win"
+    },
+    "cards": {
+      "processMapping": {
+        "title": "Process mapping & efficiency",
+        "body": "Map end-to-end workflows to remove waste and unnecessary handoffs."
+      },
+      "observability": {
+        "title": "Observability & monitoring",
+        "body": "Implement telemetry, alerts and dashboards that surface problems before they escalate."
+      },
+      "automation": {
+        "title": "Automation & runbooks",
+        "body": "Automate repeatable operational tasks and provide runbooks to reduce cognitive load."
+      },
+      "maturity": {
+        "title": "Ops maturity & training",
+        "body": "Build skills and processes so the improvements are sustained."
+      }
+    },
+    "clientTestimonial": {
+      "heading": "Client testimonial",
+      "body": "By automating our nightly reconciliation and adding observability we reduced incidents and freed 30% of our engineers' time.",
+      "author": "— Head of Ops, Payments"
+    },
+    "ready": { "heading": "Ready to start?", "book": "Book discovery" },
+    "caseStudies": {
+      "heading": "Case studies",
+      "retail": {
+        "title": "Retail — reconciliation automation",
+        "desc": "Automated nightly reconciliation to remove manual effort and reduce errors."
+      },
+      "logistics": {
+        "title": "Logistics — improved observability",
+        "desc": "Implemented observability and alerts that reduced incident time-to-detect."
+      },
+      "payments": {
+        "title": "Payments — runbooks & automation",
+        "desc": "Created runbooks and automated routine ops to reduce mean time to recover."
+      }
+    },
+    "cta": {
+      "heading": "Ready to make strategy real?",
+      "paragraph": "Book a short discovery call and we'll sketch a practical 90-day plan that starts delivering measurable outcomes quickly.",
+      "button": "Book discovery",
+      "learnMore": "See services"
+    }
+  },
+  "financeAdvisory": {
+    "pageTitle": "Financial advisory — Enkonix Insights",
+    "metaDescription": "Financial advisory for mid-market firms: actionable planning, cost-to-value analysis and operating models to improve profitability and predictability.",
+    "hero": {
+      "title": "Financial advisory for growth and resilience",
+      "paragraph": "Practical FP&A, cashflow modelling and cost-to-value analysis tailored to mid-market businesses to improve profitability and forecasting.",
+      "cta": "Book a financial review"
+    },
+    "overview": {
+      "heading": "Where finance teams need pragmatic help",
+      "paragraph": "Finance leaders often lack timely insight into product or operational value, spend too much time on manual models, and struggle to translate cost into business decisions. We build lightweight models and processes designed for clarity and action.",
+      "bullets": {
+        "1": "Manual forecasting and slow close cycles",
+        "2": "Limited visibility into cost-to-serve and unit economics",
+        "3": "Difficulty aligning finance to product and ops decisions",
+        "4": "Ad-hoc scenario planning without reusable models"
+      }
+    },
+    "imageAlt": "Financial overview",
+    "approach": {
+      "heading": "How our advisory helps",
+      "paragraph": "We focus on models and processes that finance teams can operate and hand over: fast-value pilots, repeatable FP&A templates and clear decision-support for leadership.",
+      "features": {
+        "1": {
+          "title": "Discover",
+          "body": "Rapid financial discovery to prioritise high-impact cost and revenue levers."
+        },
+        "2": {
+          "title": "Define",
+          "body": "Clear metrics and ownership so scenario models drive decisions."
+        },
+        "3": {
+          "title": "Deliver",
+          "body": "Short pilots that validate assumptions and produce reusable FP&A templates."
+        }
+      }
+    },
+    "timeline": {
+      "badge": "Typical engagement phases",
+      "week1": { "label": "Week 1", "title": "Finance discovery" },
+      "week2": { "label": "Weeks 2–4", "title": "Model & validate" },
+      "week3": { "label": "Weeks 5–8", "title": "Pilot & measure" },
+      "week4": { "label": "Week 9+", "title": "Scale" }
+    },
+    "testimonial": {
+      "quote": "The scenarios helped the board see the impact of pricing changes and we reallocated budget to the highest ROI experiments.",
+      "author": "CFO, Marketplace"
+    },
+    "servicesHeading": "Services we offer",
+    "stats": {
+      "improvement": "Typical improvement in forecast accuracy",
+      "timeToModel": "Time to a working FP&A model",
+      "runRate": "Typical early run-rate improvement we help unlock"
+    },
+    "cards": {
+      "fpna": {
+        "title": "FP&A & forecasting",
+        "body": "Build repeatable forecasting processes and scenario models."
+      },
+      "unitEconomics": {
+        "title": "Unit economics & pricing",
+        "body": "Understand margins at the customer, product and channel level."
+      },
+      "costToValue": {
+        "title": "Cost-to-value analysis",
+        "body": "Quantify the ROI of initiatives and prioritise by impact."
+      },
+      "handover": {
+        "title": "Finance handover & training",
+        "body": "Upskill finance teams and handover sustainable models."
+      }
+    },
+    "clientTestimonial": {
+      "heading": "Client testimonial",
+      "body": "The scenario models made it easy to compare options and reallocate budget — we saw early margin improvements within the quarter.",
+      "author": "CFO, Marketplace"
+    },
+    "ready": { "heading": "Ready to start?", "book": "Book discovery" },
+    "caseStudies": {
+      "heading": "Case studies",
+      "market": {
+        "alt": "Financial model",
+        "title": "Marketplace — scenario modelling",
+        "desc": "Developed scenario models that clarified pricing and reallocation choices."
+      },
+      "retail": {
+        "alt": "Improved forecasting",
+        "title": "Retail — improved forecasting",
+        "desc": "Introduced rolling forecasts and automation to shorten the cycle."
+      },
+      "saas": {
+        "alt": "Pricing optimisation",
+        "title": "SaaS — pricing optimisation",
+        "desc": "Quantified unit economics and redesigned pricing tiers to improve ARPU."
+      }
+    },
+    "cta": {
+      "heading": "Ready to make strategy real?",
+      "paragraph": "Book a short discovery call and we'll sketch a practical 90-day plan that starts delivering measurable outcomes quickly.",
+      "button": "Book discovery",
+      "learnMore": "See services"
+    }
+  },
+  "hrOrganizationalDesign": {
+    "pageTitle": "HR & Organizational design — Enkonix Insights",
+    "metaDescription": "HR and organizational design: align structure, roles and capabilities to strategy so teams can deliver with clarity and ownership.",
+    "hero": {
+      "title": "HR & organizational design that unlocks performance",
+      "paragraph": "Align structure, roles and decision rights so teams move faster, reduce handoffs and own outcomes.",
+      "cta": "Book a discovery"
+    },
+    "overview": {
+      "heading": "Common people & structure problems",
+      "paragraph": "Organisations often struggle with unclear roles, duplicated responsibilities and slow decision-making. We help design simple structures and operating models that reduce friction and improve accountability.",
+      "bullets": {
+        "1": "Overlapping roles and unclear decision rights",
+        "2": "Slow hiring and uneven capability distribution",
+        "3": "Missing performance metrics tied to outcomes",
+        "4": "Change fatigue from large, unfocused reorganisations"
+      }
+    },
+    "imageAlt": "Organizational overview",
+    "approach": {
+      "heading": "How we design organisations",
+      "paragraph": "We map current-state behaviours, design minimal changes to structure, and pilot new team models so improvements stick.",
+      "features": {
+        "1": {
+          "title": "Discover",
+          "body": "Rapid people & process discovery to identify high-impact role and workflow changes."
+        },
+        "2": {
+          "title": "Define",
+          "body": "Clear role descriptions, accountability and performance metrics so teams can own outcomes."
+        },
+        "3": {
+          "title": "Deliver",
+          "body": "Short pilots that validate new team structures and hand back repeatable processes."
+        }
+      }
+    },
+    "timeline": {
+      "week1": { "label": "Week 1", "title": "People discovery" },
+      "week2": { "label": "Weeks 2–4", "title": "Design & pilot" },
+      "week3": { "label": "Weeks 5–8", "title": "Pilot & measure" },
+      "week4": { "label": "Week 9+", "title": "Scale" }
+    },
+    "testimonial": {
+      "quote": "We simplified roles, removed duplicated work and leaders became clearer about decisions — the result was faster delivery.",
+      "author": "— Head of People"
+    },
+    "servicesHeading": "Services we offer",
+    "stats": {
+      "reduction": "Reduction in cross-team handoffs",
+      "timeToPilot": "Time to a piloted team model",
+      "improvement": "Improvement in decision velocity (typical)"
+    },
+    "cards": {
+      "organisationDesign": {
+        "title": "Organisational design",
+        "body": "Define clear roles, reporting lines and decision rights."
+      },
+      "talentMapping": {
+        "title": "Talent & capability mapping",
+        "body": "Map skills, gaps and target hiring profiles for key teams."
+      },
+      "operatingModel": {
+        "title": "Operating model & processes",
+        "body": "Create simple operating rhythms and handbooks for teams."
+      },
+      "coaching": {
+        "title": "Change & adoption coaching",
+        "body": "Help leaders embed new responsibilities and feedback loops."
+      }
+    },
+    "clientTestimonial": {
+      "heading": "Client testimonial",
+      "body": "We simplified roles, removed duplicated work and leaders became clearer about decisions — the result was faster delivery.",
+      "author": "— Head of People"
+    },
+    "ready": { "heading": "Ready to start?", "book": "Book discovery" },
+    "caseStudies": {
+      "heading": "Case studies",
+      "one": {
+        "alt": "Organisational redesign",
+        "title": "Tech scale-up — organisational redesign",
+        "desc": "Reworked reporting lines and cut decision latency for product teams."
+      },
+      "two": {
+        "alt": "Talent mapping",
+        "title": "Retail — talent & capability mapping",
+        "desc": "Mapped capability gaps and created targeted hiring plans."
+      },
+      "three": {
+        "alt": "Change adoption",
+        "title": "Logistics — change & adoption",
+        "desc": "Piloted a new operating rhythm and embedded leader routines."
+      }
+    },
+    "cta": {
+      "heading": "Ready to make strategy real?",
+      "paragraph": "Book a short discovery call and we'll sketch a practical 90-day plan that starts delivering measurable outcomes quickly.",
+      "button": "Book discovery",
+      "learnMore": "See services"
+    }
+  },
+  "technologyConsulting": {
+    "pageTitle": "Technology & IT Consulting — Enkonix Insights",
+    "metaDescription": "Technology & IT consulting: build resilient platforms, modernise legacy systems and align engineering to business outcomes.",
+    "hero": {
+      "title": "Technology & IT consulting that moves the business forward",
+      "paragraph": "Modernise legacy systems, secure your platform, and align engineering to measurable business outcomes.",
+      "cta": "Book a technology review"
+    },
+    "overview": {
+      "heading": "Common technology challenges we solve",
+      "paragraph": "Many organisations are held back by fragile legacy systems, fragmented tooling and lack of engineering alignment to core business goals. We focus on pragmatic modernisation and measurable value delivery.",
+      "bullets": {
+        "1": "Legacy platforms that slow feature delivery",
+        "2": "Unclear ownership across infrastructure and apps",
+        "3": "Security and compliance gaps",
+        "4": "High operational toil and incident frequency"
+      }
+    },
+    "imageAlt": "Strategy overview",
+    "approach": {
+      "heading": "How we help technology teams deliver",
+      "paragraph": "We assess platform health, reduce technical debt and embed practices that increase deployment frequency and reliability.",
+      "features": {
+        "1": {
+          "title": "Assess",
+          "body": "Rapid platform and architecture health checks to identify high-impact technical risks."
+        },
+        "2": {
+          "title": "Plan",
+          "body": "Roadmaps that prioritise business impact and reduce risk during migration."
+        },
+        "3": {
+          "title": "Deliver",
+          "body": "Incremental migrations and automation that lower cost and improve reliability."
+        }
+      }
+    },
+    "testimonial": {
+      "quote": "We reduced incidents and increased release confidence — our platform is now stable enough to move faster.",
+      "author": "CTO"
+    },
+    "servicesHeading": "Services we offer",
+    "stats": {
+      "uptime": "Uptime improvement in our platform projects",
+      "timeToWin": "Typical time to first measurable reliability win",
+      "reduction": "Reduction in toil through automation (typical)"
+    },
+    "cards": {
+      "platformArchitecture": {
+        "title": "Platform architecture & modernisation",
+        "body": "Re-architect services to reduce coupling, enable independent delivery and lower operational risk."
+      },
+      "cloud": {
+        "title": "Cloud & infrastructure",
+        "body": "Design secure, cost-effective cloud platforms and migration plans."
+      },
+      "observability": {
+        "title": "Observability & SRE practices",
+        "body": "Implement monitoring, runbooks and automation to reduce incident impact."
+      },
+      "security": {
+        "title": "Security & compliance",
+        "body": "Threat modelling, compliance assessments and practical remediation plans."
+      }
+    },
+    "clientTestimonial": {
+      "heading": "Client testimonial",
+      "body": "Enkonix stabilised our platform and helped us ship features with confidence — the ops burden dropped significantly.",
+      "author": "— CTO, SaaS scale-up"
+    },
+    "ready": { "heading": "Ready to start?", "book": "Book discovery" },
+    "caseStudies": {
+      "heading": "Case studies",
+      "saas": {
+        "title": "SaaS — platform modernisation",
+        "desc": "Migrated core services to a modular architecture and reduced release risk."
+      },
+      "retail": {
+        "title": "Retail — cloud migration",
+        "desc": "Lifted-and-refactored workloads to cloud and optimised costs."
+      },
+      "logistics": {
+        "title": "Logistics — SRE & observability",
+        "desc": "Introduced monitoring, alerting and runbooks to reduce incident time-to-resolution."
+      }
+    },
+    "cta": {
+      "heading": "Ready to make strategy real?",
+      "paragraph": "Book a short discovery call and we'll sketch a practical 90-day plan that starts delivering measurable outcomes quickly.",
+      "button": "Book discovery",
+      "learnMore": "See services"
+    }
+  },
+  "adminDashboard": {
+    "pageTitle": "Admin Dashboard — Enkonix",
+    "heading": "Dashboard Overview",
+    "currentDatePrefix": "Current Date —",
+    "cards": {
+      "appointments": {
+        "title": "Appointments",
+        "delta": "{{percent}} vs last week"
+      },
+      "consultations": {
+        "title": "Consultations",
+        "delta": "{{percent}} vs last week"
+      },
+      "cancelled": {
+        "title": "Cancelled",
+        "delta": "{{percent}} vs last week"
+      },
+      "urgent": {
+        "title": "Urgent Resolve",
+        "delta": "{{percent}} vs last week"
+      }
+    },
+    "charts": {
+      "userActivity": "User activity (last 7 days)",
+      "serviceBreakdown": "Service Breakdown"
+    },
+    "appointments": {
+      "title": "Today's Appointments",
+      "headers": {
+        "name": "Name",
+        "status": "Status",
+        "date": "Date",
+        "time": "Time",
+        "actions": "Actions"
+      },
+      "viewDetails": "View details"
+    }
+  }
+}
